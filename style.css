@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    background-color: #081b31;
+    color: #fff;
+    height: 5rem;
+    line-height: 5rem;
+}
+
+.choice {
+    height: 165px;
+    width: 165px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.choice:hover {
+    background-color: #081b31;
+    cursor: pointer;
+}
+
+img {
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 5rem;
+}
+
+.scorecard {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    gap: 5rem;
+    margin-top: 3rem;
+}
+
+#user-score,
+#comp-score {
+    font-size: 4rem;
+}
+
+.msg-container {
+    margin-top: 5rem;
+
+}
+
+#msg {
+    background-color: #081b31;
+    color: #fff;
+    font-size: 2rem;
+    display: inline;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+
+
+@media (max-width : 570px) {
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    h1 {
+        width: 100%;
+    
+    }
+
+    .choices {
+        flex-direction: column;
+        gap: 0rem;
+        margin-top: 1rem;
+
+    }
+
+    .choice {
+        margin-top: 1rem;
+        height: 110px;
+        width: 110px;
+    }
+
+    img {
+        height: 100px;
+        width: 100px;
+    }
+
+    .scorecard {
+        margin-top: 1.5rem;
+    }
+
+    #user-score,
+    #comp-score {
+        font-size: 3rem;
+    }
+
+    .msg-container {
+        margin-top: 3rem;
+        display: flex;
+        flex-direction: column;
+        max-width: 250px;
+    }
+
+    #msg {
+        font-size: 1.5rem;
+        padding: 0.75rem;
+        border-radius: 0.8rem;
+    }
+
+    #result {
+        display: inline;
+        font-size: 1.5rem;
+        padding: 0.75rem;
+        border-radius: 0.8rem;
+        color: #fff;
+    }
+
+}
+
+@media (max-width : 410px) {
+    #msg {
+        word-break: normal;
+    }
+
+    #result {
+        display: inline ;
+        font-size: 1.5rem;
+        padding: 0.75rem;
+        border-radius: 0.8rem;
+        color: #fff;
+    }
+
+    .msg-container {
+        margin-top: 3rem;
+        display: flex;
+        flex-direction: column;
+        max-width: 250px;
+
+    }
+
+}
+
+@media (max-height : 600px) {
+    .choices {
+        margin-top: 3rem;
+
+    }
+
+    .msg-container {
+        margin-top: 4rem;
+    }
+
+}
+
