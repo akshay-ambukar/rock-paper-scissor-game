@@ -4,6 +4,7 @@
     text-align: center;
 }
 
+
 h1 {
     background-color: #081b31;
     color: #fff;
@@ -38,6 +39,7 @@ img {
     align-items: center;
     gap: 3rem;
     margin-top: 5rem;
+    transition: all ease 0.7s;
 }
 
 .scorecard {
@@ -45,13 +47,29 @@ img {
     justify-content: center;
     align-items: center;
     font-size: 2rem;
-    gap: 5rem;
+    /* gap: 5rem; */
+    margin: auto;
     margin-top: 3rem;
+    width: 305px;
 }
 
 #user-score,
 #comp-score {
     font-size: 4rem;
+}
+
+.user{
+    background-color: rgba(66, 255, 66, 0.651);
+}
+
+.comp{
+    background-color: rgba(255, 86, 35, 0.651);
+}
+
+.score{
+    width: 50%;
+    border: 1px solid black;
+    border-radius: 12px;
 }
 
 .msg-container {
@@ -71,7 +89,7 @@ img {
 
 
 @media (max-width : 570px) {
-    body{
+    body {
         display: flex;
         justify-content: center;
         align-items: center;
@@ -80,29 +98,28 @@ img {
 
     h1 {
         width: 100%;
-    
+
     }
 
     .choices {
-        flex-direction: column;
-        gap: 0rem;
-        margin-top: 1rem;
+        flex-wrap: wrap;
+        gap: 25px;
+        margin-top: 3rem;
 
     }
 
     .choice {
-        margin-top: 1rem;
-        height: 110px;
-        width: 110px;
+        height: 140px;
+        width: 140px;
     }
 
     img {
-        height: 100px;
-        width: 100px;
+        height: 125px;
+        width: 125px;
     }
 
     .scorecard {
-        margin-top: 1.5rem;
+        margin-top: 3rem;
     }
 
     #user-score,
@@ -134,12 +151,19 @@ img {
 }
 
 @media (max-width : 410px) {
+    .choices {
+        margin-top: 2rem;
+        flex-wrap: wrap;
+        gap: 20px;
+
+    }
+
     #msg {
         word-break: normal;
     }
 
     #result {
-        display: inline ;
+        display: inline;
         font-size: 1.5rem;
         padding: 0.75rem;
         border-radius: 0.8rem;
@@ -147,24 +171,44 @@ img {
     }
 
     .msg-container {
-        margin-top: 3rem;
+        margin-top: 2rem;
         display: flex;
         flex-direction: column;
         max-width: 250px;
 
     }
 
+    .choice {
+        height: 125px;
+        width: 125px;
+    }
+
+    img {
+        height: 115px;
+        width: 115px;
+    }
+
 }
 
-@media (max-height : 600px) {
+@media (min-height: 680px){
     .choices {
         margin-top: 3rem;
-
+        flex-wrap: wrap;
+        gap: 5px;
     }
 
     .msg-container {
+        margin-top: 5rem;
+    }
+
+    .scorecard {
         margin-top: 4rem;
     }
 
 }
 
+@media (height:600px) {
+    .choices{
+        margin-top: 2rem;
+    }
+}
